@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div>
+            <h3>PAASWORD GENERATOR</h3>
+            <div class="body">
+            <input id="main" type="text" readonly placeholder="PAASWORD">
+            <span><button id="copybtn">Copy</button></span>
+            <div>
+                <span>Paasword Length</span>
+                <span id="Paaswordlength"">10</span>
+                
+            </div>
+             <!-- step="20" --> 
+            <input id="slider" type="range" min="1" max="20" >
+            
+            <div>
+            
+            <input  id="Uppercasecheck" type="checkbox">
+            <label for="Uppercasecheck">Include Uppercase Letters</label>
+            </div>
+
+            <div>
+            
+            <input id="Lowercasecheck" type="checkbox">
+            <label for="Lowercasecheck">Include Lowercase Letters</label>
+            </div>
+            
+            <div>
+            
+            <input id="Numberscheck" type="checkbox">
+            <label for="Numberscheck">Include Numbers</label>
+            </div>
+            
+            <div>
+            <input id="Symbolscheck" type="checkbox">
+            <label for="Symbolscheck">Include Symbols</label>
+
+            </div>
+
+            <div class="s">
+                <span>Strength</span>
+                <span id="Strength"> </span>
+            </div>
+        <div>
+            <button id="generatebtn">GENERATE PAASWORD</button>
+        </div>
+        </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
